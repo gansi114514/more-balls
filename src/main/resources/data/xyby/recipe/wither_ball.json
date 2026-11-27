@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A#B",
+    "#*#",
+    "BCA"
+  ],
+  "key": {
+    "#": "minecraft:wither_skeleton_skull",
+    "A": "minecraft:soul_sand",
+    "B": "minecraft:soul_soil",
+    "*": "minecraft:nether_star",
+    "C": "minecraft:wither_rose"
+  },
+  "result": {
+    "id": "xyby:wither_ball",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:raw_copper"
+  ],
+  "result": {
+    "id": "xyby:raw_copper_ball",
+    "count": 1
+  }
+}

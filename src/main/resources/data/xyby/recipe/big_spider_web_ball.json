@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:cobweb",
+    "*": "xyby:spider_web_ball"
+  },
+  "result": {
+    "id": "xyby:big_spider_web_ball",
+    "count": 1
+  }
+}

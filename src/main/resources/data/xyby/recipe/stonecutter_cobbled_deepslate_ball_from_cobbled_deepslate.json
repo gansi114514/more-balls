@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:cobbled_deepslate",
+  "result": {
+    "id": "xyby:cobbled_deepslate_ball",
+    "count": 1
+  }
+}

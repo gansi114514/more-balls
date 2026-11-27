@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "xyby",
+  "version": "${version}",
+  "name": "更多投掷球 (More Throwing Balls)",
+  "description": "添加大量全新的投掷球，每种球拥有独特效果，让战斗和冒险更加有趣！从基岩版 v0.0.3 完整移植至 Java 版。",
+  "authors": [
+    "星云本云"
+  ],
+  "contact": {
+    "homepage": "https://klpbbs.com/thread-172304-1-1.html"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/xyby/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.xyby.moreballs.MoreThrowingBallsMod"
+    ],
+    "client": [
+      "com.xyby.moreballs.MoreThrowingBallsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "minecraft:ghast_tear",
+    "xyby:small_fire_ball"
+  ],
+  "result": {
+    "id": "xyby:fire_ball",
+    "count": 1
+  }
+}

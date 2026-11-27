@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ADB",
+    "#*G",
+    "FCE"
+  ],
+  "key": {
+    "#": "minecraft:dragon_breath",
+    "A": "minecraft:ender_pearl",
+    "B": "minecraft:popped_chorus_fruit",
+    "*": "minecraft:ender_eye",
+    "C": "minecraft:experience_bottle",
+    "D": "minecraft:dragon_egg",
+    "E": "minecraft:end_crystal",
+    "F": "minecraft:amethyst_shard",
+    "G": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "xyby:ender_ball_teleport",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:end_stone",
+    "minecraft:shulker_shell"
+  ],
+  "result": {
+    "id": "xyby:shulker_ball",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:gunpowder",
+  "result": {
+    "id": "xyby:sulfur_ball",
+    "count": 1
+  }
+}

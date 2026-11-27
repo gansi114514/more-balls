@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cobweb"
+  ],
+  "result": {
+    "id": "xyby:spider_web_ball",
+    "count": 1
+  }
+}

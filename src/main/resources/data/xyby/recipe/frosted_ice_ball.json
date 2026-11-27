@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:water_bucket",
+    "*": "minecraft:blue_ice"
+  },
+  "result": {
+    "id": "xyby:frosted_ice_ball",
+    "count": 1
+  }
+}

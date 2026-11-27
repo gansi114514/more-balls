@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "# #",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "xyby:slime_ball",
+    "count": 1
+  }
+}

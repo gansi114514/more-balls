@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:gold_nugget",
+    "*": "minecraft:enchanted_golden_apple"
+  },
+  "result": {
+    "id": "xyby:enchanted_golden_apple_ball",
+    "count": 1
+  }
+}

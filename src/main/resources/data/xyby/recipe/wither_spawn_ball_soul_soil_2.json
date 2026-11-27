@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " #*",
+    "##*",
+    " #*"
+  ],
+  "key": {
+    "#": "minecraft:soul_soil",
+    "*": "minecraft:wither_skeleton_skull"
+  },
+  "result": {
+    "id": "xyby:wither_spawn_ball",
+    "count": 1
+  }
+}

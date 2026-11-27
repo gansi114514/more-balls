@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A#A",
+    "#*#",
+    "A#A"
+  ],
+  "key": {
+    "#": "minecraft:gold_ingot",
+    "A": "minecraft:gold_nugget",
+    "*": "minecraft:totem_of_undying"
+  },
+  "result": {
+    "id": "xyby:totem_of_undying_ball",
+    "count": 1
+  }
+}

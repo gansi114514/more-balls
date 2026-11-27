@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:powder_snow_bucket",
+    "*": "xyby:powder_snow_bucket_ball"
+  },
+  "result": {
+    "id": "xyby:big_powder_snowball",
+    "count": 1
+  }
+}

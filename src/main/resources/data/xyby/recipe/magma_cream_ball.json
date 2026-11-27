@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#*#",
+    " # "
+  ],
+  "key": {
+    "*": "minecraft:magma",
+    "#": "minecraft:magma_cream"
+  },
+  "result": {
+    "id": "xyby:magma_cream_ball",
+    "count": 1
+  }
+}

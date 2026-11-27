@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:warped_planks"
+  ],
+  "result": {
+    "id": "xyby:warped_planks_ball",
+    "count": 1
+  }
+}

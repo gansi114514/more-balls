@@ -1,0 +1,54 @@
+{
+  "mob.ball.hurt": {
+    "sounds": [
+      "xyby:ball/empty"
+    ]
+  },
+  "heavy.ball.1": {
+    "subtitle": "subtitles.item.heavy.ball.1",
+    "sounds": [
+      {
+        "name": "minecraft:item/mace/smash_air1",
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:item/mace/smash_air2",
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:item/mace/smash_air3",
+        "volume": 1.0
+      }
+    ]
+  },
+  "heavy.ball.2": {
+    "subtitle": "subtitles.item.heavy.ball.2",
+    "sounds": [
+      {
+        "name": "minecraft:item/mace/smash_ground1",
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:item/mace/smash_ground2",
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:item/mace/smash_ground3",
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:item/mace/smash_ground4",
+        "volume": 1.0
+      }
+    ]
+  },
+  "heavy.ball": {
+    "subtitle": "subtitles.item.heavy.ball.3",
+    "sounds": [
+      {
+        "name": "xyby:heavy_ball/smash_ground_heavy",
+        "volume": 1.0
+      }
+    ]
+  }
+}

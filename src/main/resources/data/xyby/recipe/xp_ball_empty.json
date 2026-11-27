@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:glass",
+    "A": "minecraft:experience_bottle"
+  },
+  "result": {
+    "id": "xyby:xp_ball_empty",
+    "count": 1
+  }
+}

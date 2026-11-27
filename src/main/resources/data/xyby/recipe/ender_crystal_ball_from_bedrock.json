@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:end_crystal",
+    "minecraft:bedrock"
+  ],
+  "result": {
+    "id": "xyby:ender_crystal_ball",
+    "count": 1
+  }
+}

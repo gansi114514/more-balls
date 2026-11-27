@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#*#",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:stick",
+    "*": "minecraft:torch"
+  },
+  "result": {
+    "id": "xyby:torch_ball",
+    "count": 1
+  }
+}

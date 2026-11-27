@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:iron_nugget",
+    "*": "minecraft:bucket"
+  },
+  "result": {
+    "id": "xyby:bucket_ball",
+    "count": 1
+  }
+}

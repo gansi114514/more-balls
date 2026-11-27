@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:honey_block"
+  },
+  "result": {
+    "id": "xyby:honey_ball",
+    "count": 4
+  }
+}

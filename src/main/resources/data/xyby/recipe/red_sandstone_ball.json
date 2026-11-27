@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:red_sandstone"
+  ],
+  "result": {
+    "id": "xyby:red_sandstone_ball",
+    "count": 1
+  }
+}

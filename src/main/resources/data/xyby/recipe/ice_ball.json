@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:ice"
+  ],
+  "result": {
+    "id": "xyby:ice_ball",
+    "count": 1
+  }
+}

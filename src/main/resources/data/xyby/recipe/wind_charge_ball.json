@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:breeze_rod"
+  },
+  "result": {
+    "id": "xyby:wind_charge_ball",
+    "count": 2
+  }
+}

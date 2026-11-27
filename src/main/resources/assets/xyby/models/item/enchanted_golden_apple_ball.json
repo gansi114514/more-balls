@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "xyby:item/enchanted_golden_apple_ball"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "xyby:raw_copper_ball",
+  "result": {
+    "id": "xyby:copper_ball"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xyby:block/xy_head"
+    },
+    "facing=east": {
+      "model": "xyby:block/xy_head",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xyby:block/xy_head",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xyby:block/xy_head",
+      "y": 270
+    }
+  }
+}

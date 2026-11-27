@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:red_sandstone",
+  "result": {
+    "id": "xyby:red_sandstone_ball",
+    "count": 1
+  }
+}

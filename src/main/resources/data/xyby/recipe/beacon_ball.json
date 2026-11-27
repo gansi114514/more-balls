@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "D*#",
+    "EFG"
+  ],
+  "key": {
+    "#": "minecraft:iron_block",
+    "G": "minecraft:gold_block",
+    "E": "minecraft:emerald_block",
+    "*": "minecraft:beacon",
+    "F": "minecraft:netherite_block",
+    "D": "minecraft:diamond_block",
+    "A": "minecraft:copper_block",
+    "B": "minecraft:redstone_block",
+    "C": "minecraft:lapis_block"
+  },
+  "result": {
+    "id": "xyby:beacon_ball",
+    "count": 1
+  }
+}
